@@ -1,10 +1,4 @@
 # João Gonçalves!
-Olá, estou estudando Engenharia de Software, atualmente no 7º período. 
-
-Comecei assistindo uns vídeos do Gustavo Guanabara no Youtube👨‍💻 [Curso em Vídeo](https://www.youtube.com/@CursoemVideo/)
-
-Hoje estou apaixonado pela área de tecnologia e estou aprendendo muito nos cursos da [DIO](https://www.dio.me/).
-
 
 
 
